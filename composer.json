@@ -57,9 +57,9 @@
         "ext-zlib": "*"
     },
     "require-dev": {
-        "friendsofphp/php-cs-fixer": "^3.94",
-        "pestphp/pest": "^4.4",
-        "phpstan/phpstan": "^2.1"
+        "friendsofphp/php-cs-fixer": "^3.95",
+        "pestphp/pest": "^4.7",
+        "phpstan/phpstan": "^2.2"
     },
     "suggest": {
         "ext-brotli": "Enables Brotli compression.",
